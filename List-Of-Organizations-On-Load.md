@@ -32,7 +32,7 @@
  
 * **Error Response:**
 
-  * **Code:** 400 UNAUTHORIZED <br />
+  * **Code:** 400 BAD REQUEST <br />
 
 
 
