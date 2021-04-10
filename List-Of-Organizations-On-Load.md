@@ -32,7 +32,7 @@
  
 * **Error Response:**
 
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "Log in" }`
+  * **Code:** 400 UNAUTHORIZED <br />
+
 
 
