@@ -41,6 +41,6 @@
 * **Error Response:**
 
   * **Code:** 400 BAD_REQUEST <br />
-    **Content:** `{ error : "Some smtp error" }`
+    **Content:** `{ error : "Some django error" }`
 
 
