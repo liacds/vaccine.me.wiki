@@ -4,7 +4,7 @@
 
 * **URL**
 
-  /search
+  medorganizations/search
 
 * **Method:**
 
